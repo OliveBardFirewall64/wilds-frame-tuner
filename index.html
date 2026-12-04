@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en" class="layout-rail">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wilds Frame Tuner — Calm FPS Tuning for PC</title>
+  <meta name="description" content="Wilds Frame Tuner is a calm Windows utility for offline play: diagnose stutter, tune graphics profiles and back up configs before you change anything.">
+  <meta name="keywords" content="wilds frame tuner, fps tuning utility for windows, reduce stutter in single player games, graphics profile manager desktop, shader cache check tool, config backup and restore utility, frame time report pc">
+  <meta name="author" content="Wilds Frame Tuner">
+  <meta name="robots" content="index,follow">
+  <meta name="theme-color" content="#100e0b">
+  <link rel="canonical" href="https://olivebardfirewall64.github.io/wilds-frame-tuner/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Wilds Frame Tuner">
+  <meta property="og:title" content="Wilds Frame Tuner — Calm FPS Tuning for PC">
+  <meta property="og:description" content="Wilds Frame Tuner is a calm Windows utility for offline play: diagnose stutter, tune graphics profiles and back up configs before you change anything.">
+  <meta property="og:url" content="https://olivebardfirewall64.github.io/wilds-frame-tuner/">
+  <meta property="og:image" content="https://olivebardfirewall64.github.io/wilds-frame-tuner/assets/hero.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Wilds Frame Tuner — Calm FPS Tuning for PC">
+  <meta name="twitter:description" content="Wilds Frame Tuner is a calm Windows utility for offline play: diagnose stutter, tune graphics profiles and back up configs before you change anything.">
+  <meta name="twitter:image" content="https://olivebardfirewall64.github.io/wilds-frame-tuner/assets/hero.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra%2BPetch:wght@500;600;700;800&amp;family=Manrope:wght@400;500;600&amp;display=swap">
+  <link rel="stylesheet" href="assets/style.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Wilds Frame Tuner", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Windows 10, Windows 11", "softwareVersion": "1.0.0", "description": "Wilds Frame Tuner is a calm Windows utility for offline play: diagnose stutter, tune graphics profiles and back up configs before you change anything.", "url": "https://olivebardfirewall64.github.io/wilds-frame-tuner/", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "featureList": ["Stutter diagnosis", "FPS optimization pass", "Graphics profiles", "Shader cache checks", "Config backup and restore", "Session notes"]}</script>
+</head>
+<body class="layout-rail">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#"><span class="brand-mark">WF</span>Wilds Frame Tuner</a>
+      <nav class="nav-links" aria-label="Page sections">
+        <a href="#features">Capabilities</a>
+        <a href="#how">Setup</a>
+        <a href="#faq">Help</a>
+        <a href="#safety">Boundaries</a>
+      </nav>
+      <a class="btn primary" href="#download">Grab it</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="wrap hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="dot"></span>Utility · single-player focus</p>
+        <h1>Wilds Frame Tuner: a calmer way to smooth your hunts</h1>
+        <p class="tagline">Diagnose stutter, tune graphics profiles and keep every config change reversible.</p>
+        <p class="lede">Wilds Frame Tuner is a quiet desktop companion for your own Windows machine. It walks through stutter diagnosis, graphics profiles and shader cache checks one step at a time, so you can tune a single-player hunt without guesswork and roll back anything that does not help.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#download">Download now</a>
+          <a class="btn ghost" href="#features">Browse features</a>
+        </div>
+        <ul class="chips"><li>Offline and local</li>
+<li>Reversible changes</li>
+<li>One change at a time</li>
+<li>Plain-language reports</li></ul>
+      </div>
+      <figure class="hero-figure">
+        <img src="assets/hero.svg" width="1200" height="630" alt="Wilds Frame Tuner – interface and feature overview">
+        <figcaption><span>Calm FPS and stutter tuning for single-player hunts</span><span>Version 1.0.0</span></figcaption>
+      </figure>
+    </section>
+
+    <section class="wrap download" id="download" aria-labelledby="download-title">
+      <div class="dl-copy">
+        <p class="eyebrow"><span class="dot"></span>Fresh build</p>
+        <h2 id="download-title">Wilds Frame Tuner current build</h2>
+        <p>Get the current build from the releases page and keep it in a folder you control. Double-click to open, run one diagnosis, and decide from there. The download delivers the 1.0.0 archive as published here.</p>
+        <dl class="facts">
+          <div><dt>Release</dt><dd>1.0.0</dd></div>
+          <div><dt>Target</dt><dd>x64 Windows builds</dd></div>
+          <div><dt>Scope</dt><dd>Single-player only</dd></div>
+          <div><dt>Track</dt><dd>Release</dd></div>
+        </dl>
+        <p class="fine">Run as administrator the first time to seed the settings directory. Later launches work unprivileged. Avoid read-only folders like Program Files. Windows 10 or Windows 11, 64-bit.</p>
+      </div>
+      <div class="dl-card">
+        <div class="pw-row">
+          <span class="pw-label">Password to open</span>
+          <code id="pw">github</code>
+          <button class="copy" id="copyPw" type="button" aria-label="Copy the access code">Copy code</button>
+        </div>
+        <div class="progress" id="dlProg" hidden>
+          <div class="bar"><i id="dlFill"></i></div>
+          <span id="dlPct" aria-live="polite">0%</span>
+        </div>
+        <button class="dl-btn" id="dlBtn" type="button">
+          <span class="dl-label">Download now</span>
+          <span class="size">v1.0.0</span>
+        </button>
+        <p class="dl-note">Free build. No account, no sign-up, no background service. Allow the download if your browser asks.</p>
+      </div>
+    </section>
+
+    <section class="wrap section" id="features" aria-labelledby="features-title">
+      <div class="section-head">
+        <h2 id="features-title">Tools you get, nothing behind a paywall</h2>
+        <p>Every switch writes to a plain profile you can inspect later.</p>
+      </div>
+      <div class="features-grid">
+        <article class="feature reveal" data-feature="01">
+          <span class="num">01</span>
+          <h3>Stutter diagnosis</h3>
+          <p>Capture frame-time spikes during a session and see which settings line up with them. The report is plain language, not a wall of graphs.</p>
+        </article>
+        <article class="feature reveal" data-feature="02">
+          <span class="num">02</span>
+          <h3>FPS optimization pass</h3>
+          <p>Run a guided pass over resolution, shadows and effects, applied one change at a time so you can feel the difference before keeping it.</p>
+        </article>
+        <article class="feature reveal" data-feature="03">
+          <span class="num">03</span>
+          <h3>Graphics profiles</h3>
+          <p>Store separate profiles for exploration, crowded fights and screenshots, then switch between them from a tray menu before you launch the game.</p>
+        </article>
+        <article class="feature reveal" data-feature="04">
+          <span class="num">04</span>
+          <h3>Shader cache checks</h3>
+          <p>Inspect whether the local shader cache is complete and consistent after a driver change, and clear it deliberately instead of guessing.</p>
+        </article>
+        <article class="feature reveal" data-feature="05">
+          <span class="num">05</span>
+          <h3>Config backup and restore</h3>
+          <p>Every profile is copied with a timestamp before it is written. Restore a previous state in two clicks if a setting turns out worse.</p>
+        </article>
+        <article class="feature reveal" data-feature="06">
+          <span class="num">06</span>
+          <h3>Session notes</h3>
+          <p>Keep a short log of what you changed and how the hunt felt afterwards, so a good setup is easy to repeat next weekend.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section" id="how" aria-labelledby="how-title">
+      <div class="section-head">
+        <h2 id="how-title">Order of operations</h2>
+        <p>Three short actions and the panel is ready for the session.</p>
+      </div>
+      <div class="steps">
+        <div class="step reveal">
+          <span class="n">01</span>
+          <h3>Scan the machine</h3>
+          <p>Point the utility at your Windows install and let it read display, driver and in-game setting details. Nothing leaves the computer.</p>
+        </div>
+        <div class="step reveal">
+          <span class="n">02</span>
+          <h3>Review the diagnosis</h3>
+          <p>Read the stutter and frame-time summary, then choose the one or two suggestions that match how you actually play.</p>
+        </div>
+        <div class="step reveal">
+          <span class="n">03</span>
+          <h3>Apply and keep notes</h3>
+          <p>Apply changes one at a time, note the result, and restore the previous config whenever a tweak does not help.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap section" id="faq" aria-labelledby="faq-title">
+      <div class="section-head">
+        <h2 id="faq-title">Quick reference</h2>
+        <p>The usual questions, kept short.</p>
+      </div>
+      <div class="faq-grid">
+        <details class="reveal">
+          <summary>Does Wilds Frame Tuner work with the game I play?</summary>
+          <p>It targets Windows PCs running single-player hunts and reads standard display and graphics settings. Compatibility is descriptive only — there is no partnership with or endorsement from any studio.</p>
+        </details>
+        <details class="reveal">
+          <summary>Will it raise my frame rate on its own?</summary>
+          <p>No tool can guarantee that. The utility shows where frame time is being spent, suggests one change at a time, and lets you keep or revert each step based on what you see.</p>
+        </details>
+        <details class="reveal">
+          <summary>Do I need to keep it running in the background?</summary>
+          <p>No. You open it, run a diagnosis or apply a profile, then close it. There is no resident service and no overlay attached to the game window.</p>
+        </details>
+        <details class="reveal">
+          <summary>What happens to my old settings?</summary>
+          <p>Each profile is copied with a timestamp before it is written. You can restore any earlier copy from the profiles panel, so an experiment never costs you a working setup.</p>
+        </details>
+        <details class="reveal">
+          <summary>Is it fine to use alongside anti-helper software?</summary>
+          <p>We do not promise anything about anti-helper systems. Keep the utility for offline or single-player play, and follow the rules of any game or service you use.</p>
+        </details>
+        <details class="reveal">
+          <summary>Where do my notes and profiles live?</summary>
+          <p>Locally, in a folder you choose. Nothing is sent anywhere, and you can move or delete the whole set without affecting the game itself.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="wrap section" id="safety" aria-labelledby="safety-title">
+      <div class="safety">
+        <div>
+          <p class="eyebrow"><span class="dot"></span>Limits</p>
+          <h2 id="safety-title">Boundaries of use</h2>
+          <p class="note">Designed to sit beside the game, not inside multiplayer traffic.</p>
+        </div>
+        <ul>
+          <li>Built for offline, single-player sessions on your own PC; it does not touch online play or other people&#x27;s games.</li>
+          <li>No claim of protection from anti-helper or detection systems. Use it only where single-player tools are welcome.</li>
+          <li>Every change is logged and reversible; the utility writes a copy of the previous configuration before anything is applied.</li>
+          <li>Nothing is uploaded. Reports, profiles and notes stay as plain local records on your machine.</li>
+          <li>Not affiliated with or endorsed by any game studio; game names appear only to describe compatibility.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="foot-grid">
+        <div>
+          <div class="foot-brand"><span class="brand-mark">WF</span>Wilds Frame Tuner</div>
+          <p style="margin-top:10px;max-width:44ch">Calm FPS and stutter tuning for single-player hunts. Separate project for local sessions only.</p>
+        </div>
+        <div class="foot-meta">
+          Version 1.0.0 · 2026<br>
+          MIT · local storage only
+        </div>
+      </div>
+      <p class="keywords">People also look for: wilds frame tuner, fps tuning utility for windows, reduce stutter in single player games, graphics profile manager desktop, shader cache check tool, config backup and restore utility, frame time report pc, fps-tuning, stutter-diagnosis, graphics-profiles, shader-cache, config-backup, config-restore, windows-utility, single-player</p>
+      <p style="margin-top:14px;font-size:.74rem">No endorsement is implied. Publisher and game names are trademarks of their respective holders.</p>
+    </div>
+  </footer>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>
